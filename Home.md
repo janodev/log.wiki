@@ -1,2 +1,2 @@
-- [Unified Logging](https://github.com/j4n0/log/wiki/Home/Unified-Logging)
-- [Swift-Log](https://github.com/j4n0/log/wiki/Home/Swift-Log)
+- [Unified Logging](https://github.com/j4n0/log/wiki/Unified-Logging)
+- [Swift-Log](https://github.com/j4n0/log/wiki/Swift-Log)
