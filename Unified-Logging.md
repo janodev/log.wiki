@@ -1,5 +1,3 @@
-# Unified logging
-
 ## Streaming events to the terminal
 
 You can see logs, even those previously saved, with the `log` command. However, note the "simctl spawn booted" part. This will only work if you have a simulator running (aka booted).
