@@ -1,1 +1,1 @@
-.
+![UML](https://github.com/janodev/log/blob/master/docs/PrintLogger.png?raw=true)
